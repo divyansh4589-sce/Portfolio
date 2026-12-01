@@ -30,7 +30,7 @@ This website shows my introduction, skills, projects and contact links. It works
 portfolio/
 ├── index.html
 ├── style.css
-├── images/
+├── profile.jpg
 └── README.md
 ```
 
