@@ -4,7 +4,7 @@ A responsive one-page personal portfolio website built as Project 1 of my Fullst
 
 ## Live Demo
 
-https://divyansh4589-sce.github.io/portfolio/
+https://divyansh4589-sce.github.io/Portfolio/
 
 ## About
 
